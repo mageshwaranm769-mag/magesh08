@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VeeduFind - Premium Property Rentals in Tamil Nadu</title>
+  <meta name="description" content="Discover verified property rentals, hostels, and PGs in Tamil Nadu with interactive vacancy heatmaps and AI-driven rent suggestions.">
+  
+  <!-- External Upgraded CSS Stylesheet (Neon Glassmorphism Theme) -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts (Outfit & Mukta Malar) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Mukta+Malar:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- React & ReactDOM CDN (UMD) -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+  
+  <!-- Babel Standalone CDN for live JSX compilation -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  
+  <!-- Canvas Confetti CDN for success micro-explosions -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <!-- Custom Tailwind Color Theme Configuration (Upgraded Eye-Catching Neon Palette) -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Outfit', 'Mukta Malar', 'sans-serif'],
+          },
+          colors: {
+            slate: {
+              950: '#020617',
+              900: '#0f172a',
+              850: '#151d30',
+              800: '#1e293b',
+              700: '#334155',
+            },
+            brand: {
+              magenta: '#ff007f',
+              cyan: '#00f0ff',
+              violet: '#7c3aed',
+              50: '#f5f3ff',
+              100: '#edd8ff',
+              500: '#7c3aed',
+              600: '#6d28d9',
+              700: '#5b21b6',
+            },
+          },
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen overflow-x-hidden">
+
+  <!-- React mounting root node -->
+  <div id="root"></div>
+
+  <!-- Dynamic Application Script Loader (BabelStandalone compiled at runtime) -->
+  <script type="text/babel" src="app.js"></script>
+
+</body>
+</html>

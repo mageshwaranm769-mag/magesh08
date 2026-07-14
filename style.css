@@ -1,0 +1,349 @@
+/* =====================================
+   MODERN LUXURY COLOR COMBINATION
+   Black + Gold + Silver + Royal Blue
+   UPDATED PREMIUM DARK BACKGROUND
+   ===================================== */
+
+:root {
+  /* Main Backgrounds */
+  --color-background: #2b3cc0;
+  --color-dark-panel: #0F172A;
+  --color-dark-elevated: #16213E;
+  --color-dark-hover: #1E293B;
+
+  /* Premium Main Colors */
+  --color-primary-gold: #D4AF37;
+  --color-primary-silver: #C0C0C0;
+  --color-primary-blue: #3B82F6;
+  --color-accent-purple: #8B5CF6;
+
+  /* Text Colors */
+  --color-text-white: #F8FAFC;
+  --color-text-gray: #CBD5E1;
+
+  /* Borders */
+  --color-border-subtle: rgba(255,255,255,0.08);
+  --color-border-neon: #D4AF37;
+
+  /* Luxury Neon */
+  --neon-gold: #FFD700;
+  --neon-silver: #E5E7EB;
+  --neon-blue: #60A5FA;
+  --neon-purple: #A855F7;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.25);
+  --shadow-md: 0 4px 16px rgba(0,0,0,0.35);
+  --shadow-lg: 0 8px 32px rgba(0,0,0,0.45);
+  --shadow-xl: 0 16px 48px rgba(0,0,0,0.6);
+
+  /* Transition */
+  --transition-fast: 0.2s ease;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.5s ease;
+  --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* =====================================
+   PREMIUM FULL PAGE BACKGROUND
+   ===================================== */
+
+html,
+body {
+  background:
+    linear-gradient(
+      135deg,
+      #050816 0%,
+      #0B1120 20%,
+      #111827 40%,
+      #1E1B4B 70%,
+      #0F172A 100%
+    );
+  min-height: 100vh;
+  background-attachment: fixed;
+  color: var(--color-text-white);
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Animated Luxury Overlay */
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(212,175,55,0.14),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(59,130,246,0.12),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at center,
+      rgba(139,92,246,0.08),
+      transparent 45%
+    );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* =====================================
+   GRADIENTS
+   ===================================== */
+
+.bg-gradient-eye-catch {
+  background: linear-gradient(
+    135deg,
+    #D4AF37 0%,
+    #3B82F6 50%,
+    #8B5CF6 100%
+  );
+}
+
+.bg-gradient-eye-catch:hover {
+  background: linear-gradient(
+    135deg,
+    #3B82F6 0%,
+    #D4AF37 50%,
+    #8B5CF6 100%
+  );
+}
+
+.bg-gradient-gold-blue {
+  background: linear-gradient(
+    90deg,
+    #FFD700 0%,
+    #3B82F6 100%
+  );
+}
+
+.bg-gradient-purple-gold {
+  background: linear-gradient(
+    90deg,
+    #8B5CF6 0%,
+    #FFD700 100%
+  );
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(
+    135deg,
+    #020617 0%,
+    #0F172A 50%,
+    #1E293B 100%
+  );
+}
+
+/* =====================================
+   TEXT GRADIENTS
+   ===================================== */
+
+.text-gradient-premium {
+  background: linear-gradient(
+    135deg,
+    #FFD700 0%,
+    #60A5FA 50%,
+    #A855F7 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-gold {
+  background: linear-gradient(
+    90deg,
+    #FFF8DC 0%,
+    #FFD700 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* =====================================
+   BUTTONS
+   ===================================== */
+
+.btn-premium-gold {
+  background: linear-gradient(
+    135deg,
+    #D4AF37,
+    #8B5CF6
+  );
+  color: white;
+  border: 1px solid rgba(255,215,0,0.3);
+  box-shadow:
+    0 0 20px rgba(212,175,55,0.4);
+  transition: var(--transition-base);
+}
+
+.btn-premium-gold:hover {
+  transform: translateY(-2px);
+  box-shadow:
+    0 0 35px rgba(212,175,55,0.7),
+    0 10px 30px rgba(0,0,0,0.4);
+}
+
+.btn-premium-blue {
+  background: linear-gradient(
+    135deg,
+    #2563EB,
+    #8B5CF6
+  );
+  color: white;
+  border: 1px solid rgba(96,165,250,0.3);
+  box-shadow:
+    0 0 20px rgba(59,130,246,0.4);
+}
+
+.btn-outline-gold {
+  background: transparent;
+  color: #FFD700;
+  border: 2px solid #FFD700;
+  box-shadow:
+    inset 0 0 10px rgba(255,215,0,0.08);
+  transition: var(--transition-base);
+}
+
+.btn-outline-gold:hover {
+  background: rgba(255,215,0,0.08);
+  box-shadow:
+    0 0 25px rgba(255,215,0,0.35);
+}
+
+/* =====================================
+   PREMIUM CARD DESIGN
+   ===================================== */
+
+.card-premium {
+  background: rgba(15,23,42,0.72);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: 20px;
+  backdrop-filter: blur(18px);
+  box-shadow:
+    0 10px 40px rgba(0,0,0,0.45);
+  transition: var(--transition-base);
+}
+
+.card-premium:hover {
+  transform: translateY(-4px);
+  border-color: rgba(212,175,55,0.4);
+  box-shadow:
+    0 15px 50px rgba(212,175,55,0.18),
+    0 0 25px rgba(59,130,246,0.14);
+}
+
+/* =====================================
+   INPUT FIELDS
+   ===================================== */
+
+.input-premium {
+  background: rgba(15,23,42,0.85);
+  border: 2px solid rgba(59,130,246,0.25);
+  color: #F8FAFC;
+  border-radius: 12px;
+  transition: var(--transition-base);
+}
+
+.input-premium:focus {
+  border-color: #FFD700;
+  outline: none;
+  box-shadow:
+    0 0 20px rgba(255,215,0,0.25);
+}
+
+/* =====================================
+   GLOW EFFECTS
+   ===================================== */
+
+.glow-gold {
+  box-shadow:
+    0 0 20px rgba(255,215,0,0.35),
+    0 0 40px rgba(255,215,0,0.15);
+}
+
+.glow-blue {
+  box-shadow:
+    0 0 20px rgba(59,130,246,0.3),
+    0 0 40px rgba(59,130,246,0.12);
+}
+
+.glow-purple {
+  box-shadow:
+    0 0 20px rgba(168,85,247,0.28),
+    0 0 40px rgba(168,85,247,0.12);
+}
+
+/* =====================================
+   TYPOGRAPHY
+   ===================================== */
+
+.text-heading-premium {
+  background: linear-gradient(
+    135deg,
+    #FFD700,
+    #60A5FA
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-subheading-premium {
+  color: #D4AF37;
+}
+
+.text-neon-glow {
+  color: #FFD700;
+  text-shadow:
+    0 0 10px rgba(255,215,0,0.5);
+}
+
+/* =====================================
+   SCROLLBAR
+   ===================================== */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #D4AF37,
+    #3B82F6
+  );
+  border-radius: 10px;
+}
+
+/* =====================================
+   OPTIONAL ANIMATION
+   ===================================== */
+
+@keyframes floatingGlow {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-5px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.animate-glow {
+  animation: floatingGlow 4s ease-in-out infinite;
+}
